@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://amineracao.com.br/sitemap.xml
